@@ -1,18 +1,47 @@
-# IDE
+
+# IntelliJ IDEA
 .idea/
 *.iml
-*.iws
-*.ipr
 
-# Build
+# Java compiled files
+*.class
+
+# Build directories
 out/
 target/
 build/
+
+# Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
 bin/
 
-# OS
-.DS_Store
-Thumbs.db
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Kotlin
+.kotlin/
 
 # Logs
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
